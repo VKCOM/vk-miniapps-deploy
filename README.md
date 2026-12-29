@@ -81,7 +81,10 @@ If you get an error `User authorization failed: invalid session`, try this coman
 rm ~/.config/configstore/@vkontakte/vk-miniapps-deploy.json
 ```
 
+## Further reading
+
+- [VK static hosting](https://dev.vk.ru/development/hosting/overview) — hosting requirements and limits.
+- [VK documentation MCP server](https://dev.vk.ru/development/mcp) — let your AI coding agent check `vk-hosting-config.json` against the current hosting documentation.
+
 [npm]: https://img.shields.io/npm/v/@vkontakte/vk-miniapps-deploy.svg
 [npm-url]: https://npmjs.com/package/@vkontakte/vk-miniapps-deploy
-
-For more details, visit the official [VK Developer Portal](https://dev.vk.ru/mini-apps/development/hosting/overview).
